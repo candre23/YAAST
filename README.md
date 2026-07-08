@@ -93,6 +93,12 @@ Typical output may include:
 
 The exact set depends on cleanup and mux settings.
 
+
+## Translation Example
+
+https://github.com/user-attachments/assets/ea7359e9-ee6c-43de-95a5-6d7d2fa823b3
+
+
 ## Installation
 
 YAAST requires Python and several multimedia / machine-learning dependencies. Basic Python packages can be installed automatically, but GPU acceleration depends on the user's operating system, NVIDIA driver, CUDA runtime, cuDNN/CTranslate2 compatibility, and `llama-cpp-python` backend.
