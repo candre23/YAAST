@@ -45,7 +45,7 @@ YAAST can run CPU-only, but practical use expects an NVIDIA GPU. PyTorch publish
 
 `faster-whisper` uses CTranslate2. GPU execution requires CUDA runtime libraries and cuDNN/cuBLAS availability. On Windows, CTranslate2 also requires the Visual C++ runtime. If `faster-whisper` imports successfully but fails at runtime with missing CUDA/cuDNN DLLs or shared objects, this is a system runtime issue, not a YAAST code issue.
 
-`llama-cpp-python` is the GGUF/Qwen backend. Its maintainer provides prebuilt wheels for CPU, CUDA, Metal, ROCm/HIP, and Vulkan, but the correct wheel depends on the user's Python version, CUDA version, platform, and GPU capability. The installers use those wheel indexes when requested.
+`llama-cpp-python` is the GGUF LLM backend. Its maintainer provides prebuilt wheels for CPU, CUDA, Metal, ROCm/HIP, and Vulkan, but the correct wheel depends on the user's Python version, CUDA version, platform, and GPU capability. The installers use those wheel indexes when requested.
 
 ## Quick start: Windows
 
