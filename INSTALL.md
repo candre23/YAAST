@@ -155,7 +155,7 @@ Linux:
 
 ### Vulkan fallback
 
-This may help some non-CUDA systems for the GGUF/Qwen stage, but Whisper/faster-whisper GPU acceleration is still a separate CTranslate2 issue.
+This may help some non-CUDA systems for the GGUF LLM stage, but Whisper/faster-whisper GPU acceleration is still a separate CTranslate2 issue.
 
 Windows:
 
