@@ -1,0 +1,9 @@
+# YAAST base Python dependencies.
+# Install torch and llama-cpp-python separately using the installer scripts or manual instructions.
+
+numpy>=1.24
+huggingface_hub>=0.25
+tqdm>=4.66
+tomli>=2.0; python_version < "3.11"
+faster-whisper>=1.1
+pyannote.audio>=3.3
