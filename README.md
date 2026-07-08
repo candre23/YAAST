@@ -9,6 +9,7 @@ YAAST combines:
 - **Faster-Whisper / CTranslate2** for local speech recognition
 - **Whisper large-v3** or large-v3-turbo for transcription
 - **GGUF translation models** through `llama-cpp-python`
+- **Speaker recognition for intelligent line splitting via `pyannote/speaker-diarization-community-1`
 - Optional speaker/sentence processing
 - Optional gap rescue for missed dialogue
 - Optional MKV muxing with `mkvmerge`
