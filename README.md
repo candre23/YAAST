@@ -111,7 +111,7 @@ https://github.com/user-attachments/assets/ea7359e9-ee6c-43de-95a5-6d7d2fa823b3
 
 YAAST requires Python and several multimedia / machine-learning dependencies. Basic Python packages can be installed automatically, but GPU acceleration depends on the user's operating system, NVIDIA driver, CUDA runtime, cuDNN/CTranslate2 compatibility, and `llama-cpp-python` backend.
 
-See **[INSTALL.md](INSTALL.md)** for detailed installation notes, troubleshooting, and platform-specific guidance.
+### See **[INSTALL.md](INSTALL.md)** for detailed installation notes, troubleshooting, and platform-specific guidance.
 
 ### Quick Windows install
 
