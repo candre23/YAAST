@@ -246,6 +246,7 @@ Known limitations:
 - Local models can mistranslate idioms, names, titles, and specialized terms.
 - Stronger models usually improve translation quality but require more VRAM and runtime.
 - Full-retranscription is experimental and not recommended as the default path.
+- Nearly all code in this project is AI generated, and therefore definitely inelegant and possibly unreliable.  It *works on my machine* but has not otherwise been tested or verified for safety.  The installer scripts have not been tested at all, so use them at your own risk.
 
 
 ## Project status
