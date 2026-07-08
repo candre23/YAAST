@@ -95,6 +95,13 @@ Typical output may include:
 The exact set depends on cleanup and mux settings.
 
 
+## Tkinter GUI
+
+<img width="972" height="989" alt="yaast-translate" src="https://github.com/user-attachments/assets/4fb22cbf-d99d-4a25-9b7e-e4cd049a7f3b" />
+
+<img width="976" height="990" alt="yaast-settings" src="https://github.com/user-attachments/assets/35ae98a7-d45e-465f-9e47-a841b4400df2" />
+
+
 ## Translation Example
 
 https://github.com/user-attachments/assets/ea7359e9-ee6c-43de-95a5-6d7d2fa823b3
